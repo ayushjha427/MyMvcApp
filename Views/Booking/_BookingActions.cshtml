@@ -1,0 +1,11 @@
+@model string
+
+<div class="card p-3">
+    <h4>Status: @Model</h4>
+
+    @if (Model == "Pending")
+    {
+        <button class="btn btn-success">Confirm</button>
+        <button class="btn btn-danger">Cancel</button>
+    }
+</div>

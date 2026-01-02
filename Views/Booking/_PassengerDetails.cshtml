@@ -1,0 +1,12 @@
+@using TraviyoBookingDemo.Models
+@model List<PassengerVM>
+
+<div class="card mb-3 p-3">
+    <h4>Passengers</h4>
+    <ul>
+        @foreach (var p in Model)
+        {
+            <li>@p.FullName (@p.Age yrs)</li>
+        }
+    </ul>
+</div>

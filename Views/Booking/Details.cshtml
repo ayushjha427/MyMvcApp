@@ -1,0 +1,10 @@
+@model BookingDetailsVM
+@using TraviyoBookingDemo.Models
+
+
+<h2>Booking Details</h2>
+
+<partial name="_PackageSummary" model="Model.Package" />
+<partial name="_PassengerDetails" model="Model.Passengers" />
+<partial name="_PriceBreakdown" model="Model.Price" />
+<partial name="_BookingActions" model="Model.Status" />

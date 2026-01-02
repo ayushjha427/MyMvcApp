@@ -1,0 +1,8 @@
+@using TraviyoBookingDemo.Models
+@model PackageVM
+
+<div class="card mb-3 p-3">
+    <h4>@Model.PackageName</h4>
+    <p>Travel Date: @Model.TravelDate.ToString("dd MMM yyyy")</p>
+    <p>Nights: @Model.Nights</p>
+</div>

@@ -1,0 +1,10 @@
+@using TraviyoBookingDemo.Models
+@model PriceVM
+
+<div class="card mb-3 p-3">
+    <h4>Price Breakdown</h4>
+    <p>Base Fare: ₹@Model.BaseFare</p>
+    <p>Tax: ₹@Model.Tax</p>
+    <hr />
+    <strong>Total: ₹@Model.Total</strong>
+</div>
